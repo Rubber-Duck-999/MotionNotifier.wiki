@@ -1,6 +1,6 @@
 # Welcome to the HouseGuard-CameraMonitor wiki!
 
-This will be written in C++
+This will be written in Python
 
 ## Behaviour
 CM - By far the most processing and rules based component, saves image or video if motion in view is detected. Alerts other components if motion is detected.
@@ -14,7 +14,7 @@ CM - By far the most processing and rules based component, saves image or video 
 
 | Subscribe Topics | Publish Topics     |
 | ---------        |:------------------:|
-|                  | Failure (Camera)   |
+| Component Stop   | Failure (Camera)   |
 |                  | Event CM           |
 |                  | Motion Response    |
 
